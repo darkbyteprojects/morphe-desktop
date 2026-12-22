@@ -7,13 +7,6 @@
         <item quantity="many">Níor éirigh le %1$d bhfoinse paiste lódáil. Ag úsáid na cinn ar éirigh leo lódáil</item>
         <item quantity="other">Níor éirigh le %1$d foinse paiste lódáil. Ag úsáid na cinn ar éirigh leo lódáil</item>
     </plurals>
-    <plurals name="home_banner_update_available">
-        <item quantity="one">Tá nuashonrú ar fáil ag %1$d aip phaisteáilte</item>
-        <item quantity="two">Tá nuashonruithe ar fáil ag %1$d aip phaisteáilte</item>
-        <item quantity="few">Tá nuashonruithe ar fáil ag %1$d aipeanna paisteáilte</item>
-        <item quantity="many">Tá nuashonruithe ar fáil ag %1$d aipeanna paisteáilte</item>
-        <item quantity="other">Tá nuashonruithe ar fáil ag %1$d aipeanna paisteáilte</item>
-    </plurals>
     <plurals name="settings_runtime_logs_saved_success">
         <item quantity="one">Sábháladh %1$d líne chuig %2$s</item>
         <item quantity="two">Sábháladh %1$d líne chuig %2$s</item>
@@ -97,6 +90,27 @@
         <item quantity="few">%1$d n-athrú</item>
         <item quantity="many">%1$d n-athrú</item>
         <item quantity="other">%1$d n-athrú</item>
+    </plurals>
+    <plurals name="home_seconds_ago">
+        <item quantity="one">%1$d soicind ó shin</item>
+        <item quantity="two">%1$d soicind ó shin</item>
+        <item quantity="few">%1$d soicind ó shin</item>
+        <item quantity="many">%1$d soicind ó shin</item>
+        <item quantity="other">%1$d soicind ó shin</item>
+    </plurals>
+    <plurals name="home_minutes_ago">
+        <item quantity="one">%1$d nóiméad ó shin</item>
+        <item quantity="two">%1$d nóim ó shin</item>
+        <item quantity="few">%1$d nóim ó shin</item>
+        <item quantity="many">%1$d nóim ó shin</item>
+        <item quantity="other">%1$d nóim ó shin</item>
+    </plurals>
+    <plurals name="home_hours_ago">
+        <item quantity="one">%1$du ó shin</item>
+        <item quantity="two">%1$d uair ó shin</item>
+        <item quantity="few">%1$d uair ó shin</item>
+        <item quantity="many">%1$d uair ó shin</item>
+        <item quantity="other">%1$d uair ó shin</item>
     </plurals>
     <plurals name="changelog_days_ago">
         <item quantity="one">%1$d lá ó shin</item>

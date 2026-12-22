@@ -13,6 +13,8 @@
     <!-- Home Screen - SupportedAppListRow -->
     <!-- Home Screen - SupportedAppsListPane -->
     <!-- Home Screen - YourAppsPane -->
+    <string name="home_card_any_version">ಯಾವುದೇ ಆವೃತ್ತಿ</string>
+    <!-- Home Screen - Time-of-day greetings -->
     <!-- Patches Screen -->
     <!-- Patch Selection Screen -->
     <!-- Patching Screen -->
