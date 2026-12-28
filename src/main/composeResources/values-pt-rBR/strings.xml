@@ -700,12 +700,12 @@
     <string name="versions_in_use">Em uso</string>
     <string name="versions_downloaded">Baixado</string>
     <string name="versions_following_stable">Seguindo a estável</string>
-    <string name="versions_following_prerelease">Seguindo a pré-lançamento</string>
+    <string name="versions_following_prerelease">Seguindo o pré-lançamento</string>
     <string name="versions_you_are_on">Usando atualmente</string>
     <string name="versions_go_to_in_use">Ir para a versão em uso</string>
     <string name="versions_auto_update">Atualização automática</string>
     <string name="versions_auto_update_tip_stable">Atualiza automaticamente para novos lançamentos estáveis</string>
-    <string name="versions_auto_update_tip_prerelease">Atualiza automaticamente para novas builds de pré-lançamento</string>
+    <string name="versions_auto_update_tip_prerelease">Atualiza automaticamente para novas versões de pré-lançamento</string>
     <string name="versions_pin_tip">Permanece nesta versão até ser alterada</string>
     <string name="versions_use">Usar %1$s</string>
     <string name="versions_downloading_progress">Baixando… %1$d%</string>
